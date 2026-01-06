@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <h1>FastCar Rentals</h1>
+    <nav>
+        <ul>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#cart">Cart</a></li>
+        </ul>
+    </nav>
+    <p class="cart-status">🛒 Items: <span id="cartCount">0</span></p>
+</header>
+
+<section id="cars">
+    <h2>Available Cars</h2>
+    <div class="car-list"></div>
+</section>
+
+<section id="cart">
+    <h2>Your Cart</h2>
+    <div class="cart-list"></div>
+    <div class="cart-total">
+        <strong>Total: ₱<span id="total">0</span></strong>
+    </div>
+    
+    
+    <button id="checkout">Checkout</button>
+
+
+
+</section>
+
+<section class="rental-info">
+    <h2>Why Choose FastCar Rentals?</h2>
+
+    <p>
+        FastCar Rentals offers affordable, reliable, and well-maintained vehicles
+        for your daily transportation needs. Whether for travel, business, or
+        personal use, we provide a smooth and hassle-free rental experience.
+    </p>
+
+    <div class="info-grid">
+        <div class="info-box">
+            <h3>🚘 Wide Vehicle Selection</h3>
+            <p>
+                Choose from economy cars, sedans, and pickup trucks suitable
+                for city driving or long trips.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>💰 Affordable Pricing</h3>
+            <p>
+                Transparent pricing with no hidden charges. Pay only for
+                the days you rent.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>🛠 Well-Maintained Cars</h3>
+            <p>
+                All vehicles are regularly serviced and safety-checked
+                to ensure a comfortable ride.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>📞 24/7 Customer Support</h3>
+            <p>
+                Our support team is available anytime to assist you
+                before, during, and after your rental.
+            </p>
+        </div>
+    </div>
+    
+</section>
+
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions or need help? Reach us anytime.</p>
+
+    <div class="contact-icons">
+        <a href="#" aria-label="Facebook">
+            <i class='bx bxl-facebook'></i>
+            <span>FastCar Rentals</span>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+            <i class='bx bxl-instagram'></i>
+            <span>@fastcarrentals</span>
+        </a>
+
+        <a href="mailto:fastcar@gmail.com" aria-label="Email">
+            <i class='bx bx-envelope'></i>
+            <span>fastcar@gmail.com</span>
+        </a>
+    </div>
+</section>
+
+
+
+<!-- IMPORTANT: app.js NOT script.js -->
+<script src="app.js"></script>
+</body>
+</html>
